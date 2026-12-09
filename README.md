@@ -46,3 +46,11 @@ The existing English source localization is credited to the original official PC
 ## Disclaimer
 
 No original game files, ROMs, cartridge dumps or copyrighted game assets are distributed. Please use your own legally obtained copies of the games.
+
+## First Look - December 2026
+
+<!-- december-2026-preview -->
+
+![English title screen - work in progress](screenshots/06_Blade_Arcus_Rebellion.png)
+
+*English title screen - work in progress*
