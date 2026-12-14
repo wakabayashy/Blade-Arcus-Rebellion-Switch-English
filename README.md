@@ -1,6 +1,6 @@
 # BLADE ARCUS Rebellion from Shining — Nintendo Switch English Localization Port
 
-> **Status: Official PC English localization port and translation of Rebellion-exclusive content — early development.**
+> **Status: Private Beta Testing — access on request.**
 
 An English localization project for the Japanese Nintendo Switch version of **BLADE ARCUS Rebellion from Shining**, released in Japan on March 14, 2019.
 
@@ -16,13 +16,15 @@ The two versions are not identical. Rebellion is a later edition with additional
 
 The objective is to preserve the established official English localization rather than retranslating the entire game from Japanese, while making the newer Rebellion content accessible in English.
 
+The project has now entered **Private Beta Testing**. Testing focuses on the accuracy of the ported English text, Rebellion-exclusive material, text layout, consistency and technical behavior on the Japanese Switch version. Beta access is available on request through Discord; feedback and bug reports are welcome.
+
 ## Current Status
 
 - **Target platform:** Nintendo Switch (Japanese version)
 - **Source localization:** Blade Arcus from Shining: Battle Arena (PC / Steam, 2016)
 - **Target game:** BLADE ARCUS Rebellion from Shining (2019)
-- **Development:** Early stage
-- **Beta testing:** Not started
+- **Current status:** Private Beta Testing — access on request through Discord
+- **Beta scope:** Testing the official PC localization port, Rebellion-exclusive translation and integration, text layout, terminology and technical compatibility
 - **Public release:** Not announced
 
 ## Reference Editions
